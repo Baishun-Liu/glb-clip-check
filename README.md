@@ -19,4 +19,6 @@ An original mushroom sentinel. The preview was captured after exporting and load
 
 ## Availability
 
-AI-assisted procedural character work for browser games. Indicative quote USD 65 for one original low-poly character of similar complexity with three short clips. Scope, rights and delivery subject to separate agreement. [Ask about an asset](https://github.com/Baishun-Liu/glb-clip-check/issues/new) without posting confidential art or contact details.
+[Ask about the ready-made Coppercap GLB · USD 9](https://github.com/Baishun-Liu/glb-clip-check/issues/new?title=Coppercap%20GLB%20inquiry&body=Target%20engine%3A%20%0AIntended%20use%3A%20) for non-exclusive use in one game. Includes the textured model and all three clips shown above. No custom edits or engine conversion included.
+
+For a custom character of similar complexity with three short clips, the indicative price is USD 65. Both offers use AI-assisted procedural modeling. Rights, payment and delivery require separate agreement. Issues are public. Please omit personal details and confidential material.
